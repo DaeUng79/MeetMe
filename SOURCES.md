@@ -1,5 +1,10 @@
 # 시안 근거 및 최종 점검
 
+## AI챔피언 블랙 인증식 (2026-12-13 확인)
+- [오대웅 AI챔피언 인증 페이지](https://ai-champ.kr/ZTsCiGSCLC8/): AI챔피언 블랙 인증과 인증일 2026-12-10 확인.
+- [행정안전부 인증식 보도자료](https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131636): 고급과정 160시간, 인증자 43명 확인.
+- 인증식 사진 2점은 사용자가 제공한 파일이며, 각각 [뉴시스](https://www.newsis.com/view/NISI20261210_0021563716)와 [연합뉴스](https://n.news.naver.com/article/001/0016492261) 출처와 링크를 표시했습니다.
+
 확인 기준: 2026-10-13
 
 ## 최근 프로젝트 (2026-11-03 확인)
