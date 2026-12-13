@@ -97,7 +97,6 @@ h2{font-size:clamp(30px,3vw,46px)}
 .champion-content{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,72px);align-items:start}
 .champion-detail h3{font-size:20px;margin-top:9px}
 .champion-detail>p{font-size:13px;line-height:1.8;color:var(--muted);margin-top:12px}
-.champion-summary strong{color:#846b3c;font-weight:750}
 .champion-detail .champion-facts{color:var(--ink);font-size:12px;font-weight:700}
 .champion-links{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:22px}
 .champion-links a{font-size:12px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
