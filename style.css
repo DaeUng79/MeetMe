@@ -91,24 +91,20 @@ h2{font-size:clamp(30px,3vw,46px)}
 .teaching-contributions h3{font-size:13px}
 .teaching-contributions ul{list-style:none;padding:0;margin:0;color:var(--muted)}
 .teaching-contributions li+li{margin-top:8px}
-.champion{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.champion-head{align-items:end}
-.champion h2 em{font-style:normal;color:#8a6d39}
-.champion-story{display:flex;justify-content:space-between;align-items:end;gap:35px;padding:27px 0 30px;border-top:2px solid var(--ink)}
-.champion-copy{max-width:710px}
-.champion-tag{font-size:11px;font-weight:700;letter-spacing:.06em;color:#846b3c}
-.champion-intro{margin-top:12px;color:var(--muted);font-size:14px;line-height:1.85}
-.champion-facts{display:flex;gap:22px;flex-wrap:wrap;margin-top:16px;font-size:12px;font-weight:700}
-.champion-facts span+span{border-left:1px solid #c9c8bf;padding-left:22px}
-.champion-links{display:flex;align-items:flex-start;flex-direction:column;gap:14px;flex:none}
-.champion-text-link,.champion-gallery-footer a{font-size:12px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
-.champion-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.champion-gallery figure{margin:0;min-width:0}
-.champion-gallery img{display:block;width:100%;height:auto}
-.champion-gallery figcaption{display:flex;justify-content:space-between;gap:10px;margin-top:10px;font-size:11px;color:var(--muted)}
-.champion-gallery-footer{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
-.champion-gallery-footer>div{display:flex;gap:22px;flex-wrap:wrap;color:var(--ink)}
-@media(max-width:700px){.champion h2 br{display:none}.champion-story{display:block;padding-top:22px}.champion-links{margin-top:24px}.champion-gallery{grid-template-columns:1fr;gap:25px}.champion-gallery-footer{margin-top:24px}}
+.champion{border-bottom:1px solid var(--line)}
+.champion-entry{display:grid;grid-template-columns:82px minmax(0,1fr);gap:18px;padding-top:28px;border-top:1px solid var(--line)}
+.champion-entry time{font-size:12px;color:var(--muted)}
+.champion-content{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,72px);align-items:start}
+.champion-detail h3{font-size:20px;margin-top:9px}
+.champion-detail>p{font-size:13px;line-height:1.8;color:var(--muted);margin-top:12px}
+.champion-detail .champion-facts{color:var(--ink);font-size:12px;font-weight:700}
+.champion-links{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:22px}
+.champion-links a{font-size:12px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.champion-photo{margin:0;min-width:0}
+.champion-photo img{display:block;width:100%;height:auto}
+.champion-photo figcaption{font-size:11px;color:var(--muted);margin-top:10px;line-height:1.6}
+@media(max-width:1000px){.champion-entry{grid-template-columns:140px minmax(0,1fr);gap:25px}.champion-content{grid-template-columns:1fr;gap:26px}}
+@media(max-width:700px){.champion-entry{grid-template-columns:1fr;gap:8px;padding-top:24px}.champion-detail h3{font-size:19px}.champion-detail h3 br{display:none}.champion-content{gap:24px}}
 .timeline{max-width:930px;margin-left:auto}
 .timeline article{display:grid;grid-template-columns:140px 1fr;padding:28px 0;border-top:1px solid var(--line);gap:25px}
 .timeline time{font-size:12px;color:var(--muted)}
@@ -173,8 +169,6 @@ footer{display:flex;gap:25px;align-items:center;justify-content:space-between;pa
 .player-caption a{color:#e1ded5;text-decoration:underline;text-underline-offset:3px}
 .news-coverage{max-width:1408px;margin:54px auto 0;padding-top:30px;border-top:1px solid #454a4b}
 .coverage-label{font-size:10px;letter-spacing:.14em;color:var(--gold);margin-bottom:18px;font-weight:650}
-.coverage-more-links{display:flex;align-items:center;gap:10px 22px;flex-wrap:wrap;margin-top:20px;font-size:12px;color:var(--muted)}
-.coverage-more-links a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 .coverage-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .coverage-card{overflow:hidden;background:#292e30;color:var(--paper);border:1px solid #3b4142}
 .coverage-image{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#353b3d}
