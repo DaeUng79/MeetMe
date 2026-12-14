@@ -100,9 +100,10 @@ h2{font-size:clamp(30px,3vw,46px)}
 .champion-detail .champion-facts{color:var(--ink);font-size:12px;font-weight:700}
 .champion-links{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:22px}
 .champion-links a{font-size:12px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
-.champion-photo{margin:0;min-width:0}
+.champion-gallery{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(16px,2vw,24px);min-width:0}
+.champion-photo{margin:0}
 .champion-photo img{display:block;width:100%;height:auto}
-.champion-photo figcaption{font-size:11px;color:var(--muted);margin-top:10px;line-height:1.6}
+.champion-photo figcaption{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.6}
 @media(max-width:1000px){.champion-entry{grid-template-columns:140px minmax(0,1fr);gap:25px}.champion-content{grid-template-columns:1fr;gap:26px}}
 @media(max-width:700px){.champion-entry{grid-template-columns:1fr;gap:8px;padding-top:24px}.champion-detail h3{font-size:19px}.champion-detail h3 br{display:none}.champion-content{gap:24px}}
 .timeline{max-width:930px;margin-left:auto}
