@@ -4,6 +4,7 @@
 - [오대웅 AI챔피언 인증 페이지](https://ai-champ.kr/ZTsCiGSCLC8/): AI챔피언 블랙 인증과 인증일 2026-12-10 확인.
 - [행정안전부 인증식 보도자료](https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131636): 고급과정 160시간, 인증자 43명 확인.
 - 인증식 사진은 2026-12-14에 사용자가 제공한 `6-007.jpg`(인증서 수여)와 `7-001.jpg`(참석자 단체사진)를 사용했습니다. 관련 보도는 [연합뉴스 기사](https://n.news.naver.com/article/001/0016492261)에서 확인할 수 있습니다.
+- 인증서 미리보기는 2026-12-15에 사용자가 제공한 행정안전부장관 발급 [AI챔피언 블랙 인증서 PDF](assets/ai-champion-black-2026-certificate.pdf)에서 만들었습니다.
 
 확인 기준: 2026-10-13
 
