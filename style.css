@@ -94,11 +94,11 @@ h2{font-size:clamp(30px,3vw,46px)}
 .champion{border-bottom:1px solid var(--line)}
 .champion-entry{display:grid;grid-template-columns:82px minmax(0,1fr);gap:18px;padding-top:28px;border-top:1px solid var(--line)}
 .champion-entry time{font-size:12px;color:var(--muted)}
-.champion-content{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,72px);align-items:start}
+.champion-content{--champion-column-gap:clamp(30px,5vw,72px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:var(--champion-column-gap);align-items:start;container-type:inline-size}
 .champion-detail h3{font-size:20px;margin-top:9px}
 .champion-detail>p{font-size:13px;line-height:1.8;color:var(--muted);margin-top:12px}
 .champion-detail .champion-facts{color:var(--ink);font-size:12px;font-weight:700}
-.champion-certificate{display:grid;grid-template-columns:clamp(100px,12vw,116px) minmax(0,1fr);align-items:center;gap:clamp(14px,2vw,20px);margin-top:20px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.champion-certificate{display:grid;grid-template-columns:var(--champion-preview-width,clamp(136px,36vw,160px)) minmax(0,1fr);align-items:center;gap:clamp(14px,2vw,20px);margin-top:20px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .champion-certificate-preview img{display:block;width:100%;height:auto;margin-bottom:6px}
 .champion-certificate h4{margin:0;font-size:15px;line-height:1.4;letter-spacing:-.03em}
 .champion-certificate p{margin:6px 0 10px;font-size:12px;color:var(--muted)}
@@ -110,6 +110,12 @@ h2{font-size:clamp(30px,3vw,46px)}
 .champion-photo{margin:0}
 .champion-photo img{display:block;width:100%;height:auto}
 .champion-photo figcaption{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.6}
+@media(width > 1000px){
+  .champion-certificate{
+    /* Match the first photo's height using the gallery share and both image ratios. */
+    --champion-preview-width:calc((100cqw - var(--champion-column-gap)) * .6 * (409 / 1024) * (453 / 640));
+  }
+}
 @media(max-width:1000px){.champion-entry{grid-template-columns:140px minmax(0,1fr);gap:25px}.champion-content{grid-template-columns:1fr;gap:26px}}
 @media(max-width:700px){.champion-entry{grid-template-columns:1fr;gap:8px;padding-top:24px}.champion-detail h3{font-size:19px}.champion-detail h3 br{display:none}.champion-content{gap:24px}}
 .timeline{max-width:930px;margin-left:auto}
