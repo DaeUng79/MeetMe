@@ -1,5 +1,9 @@
 # 시안 근거 및 최종 점검
 
+## 제16회 지방행정의 달인 (2026-12-30 확인)
+- 사용자 제공 시상식 사진과 행정안전부장관 표창장으로 수상일(2026. 12. 28.)과 수상자 오대웅을 확인했습니다.
+- [경남도민일보 기사](https://www.idomin.com/news/articleView.html?idxno=2023376) 제목과 게시일(2026. 12. 29.)을 반영했습니다.
+
 ## AI챔피언 블랙 인증식 (2026-12-13 확인)
 - [오대웅 AI챔피언 인증 페이지](https://ai-champ.kr/ZTsCiGSCLC8/): AI챔피언 블랙 인증과 인증일 2026-12-10 확인.
 - [행정안전부 인증식 보도자료](https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131636): 고급과정 160시간, 인증자 43명 확인.

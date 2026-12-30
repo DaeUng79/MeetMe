@@ -121,3 +121,9 @@
 .has-card footer {flex-direction:row;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:0 16px;font-size:12px;padding-block:24px calc(14px + env(safe-area-inset-bottom))}
 .has-card footer span {width:100%;line-height:1.8}
 .has-card footer a {display:inline-flex;align-items:center;min-height:44px}
+.business-card .award-copy :is(h2,.eyebrow) {display:none}
+.business-card .award-feature {gap:6px}
+.business-card details .award-photo {display:block}
+.business-card details .award-record a {display:grid;font-size:13px;text-decoration:none}
+.business-card .award-press {gap:8px}
+.business-card .award-press strong {color:var(--ink);font-size:16px}

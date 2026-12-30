@@ -3,6 +3,18 @@
   const main = document.getElementById("main");
   if (!window.HTMLDialogElement) return;
 
+  const viewer = document.getElementById("award-viewer");
+  const documentLink = main.querySelector(".award-document");
+  documentLink.addEventListener("click", event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    viewer.querySelector("div").replaceChildren(documentLink.querySelector(".award-paper").cloneNode(true));
+    viewer.showModal();
+  });
+  viewer.addEventListener("click", event => {
+    if (event.target === viewer) viewer.close();
+  });
+
   function mountCard() {
     const card = document.getElementById("card-template").content.firstElementChild.cloneNode(true);
     const tabs = [...card.querySelectorAll('[role="tab"]')];
@@ -48,7 +60,10 @@
       main.querySelector(".needs-list"));
 
     const certification = main.querySelector('.timeline a[href="#champion"]').closest("article");
-    const milestones = [...main.querySelectorAll(".timeline article")].filter(article => article !== certification);
+    const award = entry(historyPanel, main.querySelector("#dalin-title").textContent,
+      "2026. 12. 28. · 행정안전부장관 표창 · 경남도민일보", main.querySelector(".award-feature"));
+    const milestones = [...main.querySelectorAll(".timeline article")].filter(article =>
+      article !== certification && !article.querySelector('a[href="#dalin"]'));
     const champion = entry(historyPanel, certification.querySelector("h3").textContent,
       "2026. 12. 10. · 행정안전부", certification.querySelector(".certification-logos"),
       main.querySelector(".champion-content"));
@@ -57,7 +72,6 @@
       const tag = article.querySelector(".timeline-tag").textContent;
       entry(historyPanel, article.querySelector("h3").textContent, year + " · " + tag, article);
     }
-    if (milestones.length) milestone(milestones.shift());
     const news = entry(historyPanel, "공무원들이 만든 ‘양산판 챗GPT’", "2025. 12. 02. · KNN 인터뷰",
       main.querySelector(".news-inner"));
     main.querySelectorAll(".coverage-card").forEach(article => {
@@ -115,7 +129,7 @@
         return;
       }
       if (contact.open) contact.close();
-      const row = { "#champion": champion, "#news": news, "#needs": needs }[hash];
+      const row = { "#dalin": award, "#champion": champion, "#news": news, "#needs": needs }[hash];
       const panel = row?.parentElement || panels.find(item => item.id === "panel-" + hash.slice(1));
       select(panel || work);
       if (row) row.open = true;
